@@ -1,0 +1,9 @@
+.container{
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+
+.titulo{
+    text-align: center;
+}
